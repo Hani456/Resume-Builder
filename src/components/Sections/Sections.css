@@ -1,0 +1,7 @@
+.custom-textarea{
+    resize:none;
+}
+
+.custom-textarea:focus{
+    box-shadow: none;
+}

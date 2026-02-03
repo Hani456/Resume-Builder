@@ -1,0 +1,10 @@
+.theme-button{
+    color: #2b6777; 
+    border: 1px solid #2b6777;
+    border-radius: 2px;
+}
+
+.theme-button:hover{
+    color: white;
+    background-color: #2b6777;
+}

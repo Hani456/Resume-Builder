@@ -1,0 +1,18 @@
+.sydney-right{
+    color:white;
+    /* line-height: 2.5px; */
+}
+
+h6{
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: white;
+}
+
+p{
+    font-family: 'PT Sans', sans-serif;
+}
+
+.line-gap{
+    line-height: 1px;
+}

@@ -1,0 +1,19 @@
+.active-section{
+    border-bottom: 1px solid #2b6777 !important;
+    color: #2b6777 !important;
+}
+
+.nav-link{
+    color: black;
+    border: none;
+}
+
+.nav-link:hover{
+    color: black;
+}
+
+h5{
+    font-family: 'Playfair Display', serif;
+    font-weight: 600;
+    color: black;
+}
